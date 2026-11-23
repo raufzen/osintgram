@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Osintgram - Instagram OSINT Reconnaissance Analysis Suite">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060613"/>
+      <stop offset="50%" stop-color="#0e0c24"/>
+      <stop offset="100%" stop-color="#190a2d"/>
+    </linearGradient>
+    <radialGradient id="glow-ig" cx="25%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#e1306c" stop-opacity="0.36"/>
+      <stop offset="60%" stop-color="#c13584" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#833ab4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="80%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#06b6d4" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#262348" stroke-width="0.9" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="ig-title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fa7e1e"/>
+      <stop offset="35%" stop-color="#d62976"/>
+      <stop offset="70%" stop-color="#962fbf"/>
+      <stop offset="100%" stop-color="#4f5bd5"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#glow-ig)"/>
+  <rect width="1280" height="640" fill="url(#glow-cyan)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+
+  <!-- Outer Frame -->
+  <rect x="30" y="30" width="1220" height="580" rx="20" fill="none" stroke="#2c2754" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Top bar -->
+  <line x1="80" y1="85" x2="1200" y2="85" stroke="#262348" stroke-width="1.5"/>
+  <text x="80" y="70" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#7d7ea8">GITHUB.COM / RAUFZEN / OSINTGRAM</text>
+  <text x="1200" y="70" text-anchor="end" font-family="monospace,Courier" font-size="14" font-weight="700" fill="#f43f5e">OSINT &amp; RECON · v2.0</text>
+
+  <!-- Main Hero Block -->
+  <g transform="translate(80, 140)">
+    <!-- Lens / Radar Box -->
+    <g transform="translate(0, 10)">
+      <rect width="110" height="110" rx="26" fill="#14122d" stroke="#5b3b7e" stroke-width="2" filter="url(#glow)"/>
+      <circle cx="55" cy="55" r="32" fill="none" stroke="url(#ig-title)" stroke-width="3"/>
+      <circle cx="55" cy="55" r="18" fill="none" stroke="#f472b6" stroke-width="2.2"/>
+      <circle cx="55" cy="55" r="5" fill="#38bdf8" filter="url(#glow)"/>
+      <!-- Crosshairs -->
+      <line x1="55" y1="12" x2="55" y2="24" stroke="#fa7e1e" stroke-width="2.5"/>
+      <line x1="55" y1="86" x2="55" y2="98" stroke="#fa7e1e" stroke-width="2.5"/>
+      <line x1="12" y1="55" x2="24" y2="55" stroke="#fa7e1e" stroke-width="2.5"/>
+      <line x1="86" y1="55" x2="98" y2="55" stroke="#fa7e1e" stroke-width="2.5"/>
+    </g>
+
+    <!-- Main Title & Tagline -->
+    <text x="145" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="64" font-weight="900" letter-spacing="-1.5" fill="url(#ig-title)">Osintgram</text>
+    <text x="145" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="500" fill="#cbd5e1">Instagram OSINT &amp; Reconnaissance Analysis Suite</text>
+
+    <!-- Feature Pill Badges -->
+    <g transform="translate(0, 175)">
+      <rect x="0" y="0" width="185" height="44" rx="10" fill="#181533" stroke="#e1306c" stroke-width="1.4"/>
+      <text x="92" y="27" text-anchor="middle" font-family="monospace,Courier" font-size="14" font-weight="700" fill="#fda4af">INSTAGRAM RECON</text>
+
+      <rect x="205" y="0" width="175" height="44" rx="10" fill="#181533" stroke="#8b5cf6" stroke-width="1.4"/>
+      <text x="292" y="27" text-anchor="middle" font-family="monospace,Courier" font-size="14" font-weight="700" fill="#c4b5fd">LOCAL AI &amp; OLLAMA</text>
+
+      <rect x="400" y="0" width="185" height="44" rx="10" fill="#181533" stroke="#06b6d4" stroke-width="1.4"/>
+      <text x="492" y="27" text-anchor="middle" font-family="monospace,Courier" font-size="14" font-weight="700" fill="#67e8f9">GEOLOCATION MAP</text>
+
+      <rect x="605" y="0" width="180" height="44" rx="10" fill="#181533" stroke="#f59e0b" stroke-width="1.4"/>
+      <text x="695" y="27" text-anchor="middle" font-family="monospace,Courier" font-size="14" font-weight="700" fill="#fcd34d">POSTING HEATMAP</text>
+
+      <rect x="805" y="0" width="175" height="44" rx="10" fill="#181533" stroke="#10b981" stroke-width="1.4"/>
+      <text x="892" y="27" text-anchor="middle" font-family="monospace,Courier" font-size="14" font-weight="700" fill="#6ee7b7">100% LOCAL RUN</text>
+    </g>
+
+    <!-- Highlights Banner Box -->
+    <g transform="translate(0, 245)">
+      <rect x="0" y="0" width="1120" height="70" rx="12" fill="#110f26" stroke="#322952" stroke-width="1.2"/>
+      <text x="24" y="42" font-family="monospace,Courier" font-size="16" fill="#f43f5e">$</text>
+      <text x="45" y="42" font-family="monospace,Courier" font-size="15" font-weight="600" fill="#e2e8f0">python -m src.web.app --host 127.0.0.1 --port 8000</text>
+      <rect x="950" y="16" width="145" height="38" rx="8" fill="#2d133b" stroke="#db2777" stroke-width="1"/>
+      <text x="1022" y="40" text-anchor="middle" font-family="monospace,Courier" font-size="13" font-weight="700" fill="#fbcfe8">v2.0 STABLE</text>
+    </g>
+
+    <!-- Footer Bar -->
+    <g transform="translate(0, 360)">
+      <line x1="0" y1="0" x2="1120" y2="0" stroke="#262348" stroke-width="1.5"/>
+      <text x="0" y="32" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="16" font-weight="700" fill="#7d7ea8">CURATED &amp; MAINTAINED BY <tspan fill="#ffffff">RAUF ZEN</tspan> (@raufzen)</text>
+      <text x="1120" y="32" text-anchor="end" font-family="monospace,Courier" font-size="14" font-weight="600" fill="#7d7ea8">GPLv3 LICENSE · 100% OPEN SOURCE</text>
+    </g>
+  </g>
+</svg>
