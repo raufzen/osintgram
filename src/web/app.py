@@ -862,7 +862,7 @@ def _sse(event: dict) -> str:
     return f"data: {json.dumps(event, ensure_ascii=False, default=str)}\n\n"
 
 
-REPOSITORY_URL = "https://github.com/raufzen/osintgram"
+REPOSITORY_URL = "https://github.com/Datalux/Osintgram"
 # Third-party libraries the web UI runs on, credited in the page footer:
 # (distribution name, what it's used for, project URL). Version and license
 # are read from the installed package's own metadata, so the credits always

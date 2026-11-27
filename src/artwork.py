@@ -1,6 +1,6 @@
 # Shown under the logo in the web UI's header (see /api/about).
 version = "2.0"
-author = "Rauf Zen (@raufzen)"
+author = "Giuseppe Criscione"
 
 ascii_art = r"""
 ________         .__        __                               
